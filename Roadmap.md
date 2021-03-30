@@ -67,12 +67,9 @@ We should begin generating state returns. We will order them by perceived diffic
 
 
 
-| State | Abbr | Population | State Income Tax | Capital Gains Rates | Graduated Rates |
-| --- | --- | --- | --- | --- | --- | --- |
+| State | Abbr | Pop | Has tax | CG | Graduated |
+| --- | --- | --- | --- | --- | --- |
 | Pennsylvania | PA  | 12,801,989 | TRUE | FALSE | FALSE |
-
-
-
 | Illinois | IL  | 12,671,821 | TRUE | FALSE | FALSE |
 | Ohio | OH  | 11,689,100 | TRUE | FALSE | FALSE |
 | North   Carolina | NC  | 10,488,084 | TRUE | FALSE | FALSE |
@@ -128,6 +125,7 @@ We should begin generating state returns. We will order them by perceived diffic
 | South   Dakota | SD  | 884,659 | FALSE | FALSE | FALSE |
 | Alaska | AK  | 731,545 | FALSE | FALSE | FALSE |
 | Wyoming | WY  | 578,759 | FALSE | FALSE | FALSE |
+
 
 
 
