@@ -65,9 +65,8 @@ In 2014 there were two additions to Form 1040 due to the implementation of the A
 
 We should begin generating state returns. We will order them by perceived difficulty for now, as well as state population size. This will attempt to categorize them by complexity.
 
-{|
-|State|Abbr|Population|Has State Income Tax|Has Special Capital Gains Rates|Has Graduated Rates|
-|-
+|State|Abbr|Population|Has State Income Tax|Has Special Capital Gains Rates [1] |Has Graduated Rates [2]
+|-----|----|----|-----| ----| ----| ----|
 |Pennsylvania|PA |12,801,989|TRUE|FALSE|FALSE|
 |Illinois|IL |12,671,821|TRUE|FALSE|FALSE|
 |Ohio|OH |11,689,100|TRUE|FALSE|FALSE|
@@ -124,7 +123,7 @@ We should begin generating state returns. We will order them by perceived diffic
 |South Dakota|SD |884,659|FALSE|FALSE|FALSE|
 |Alaska|AK |731,545|FALSE|FALSE|FALSE|
 |Wyoming|WY |578,759|FALSE|FALSE|FALSE|
-|}
+
 
 References:
 [1]: https://www.cbpp.org/research/state-budget-and-tax/state-taxes-on-capital-gains
