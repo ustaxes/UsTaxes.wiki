@@ -67,7 +67,7 @@ We should begin generating state returns. We will order them by perceived diffic
 
 
 
-| State | Abbr | Pop | Has tax | CG | Graduated |
+| State | Abbr | Pop | Has tax | CG [1] | Graduated [2] |
 | --- | --- | --- | --- | --- | --- |
 | Pennsylvania | PA  | 12,801,989 | TRUE | FALSE | FALSE |
 | Illinois | IL  | 12,671,821 | TRUE | FALSE | FALSE |
@@ -127,8 +127,7 @@ We should begin generating state returns. We will order them by perceived diffic
 | Wyoming | WY  | 578,759 | FALSE | FALSE | FALSE |
 
 
-
-
 References:
+
 [1]: https://www.cbpp.org/research/state-budget-and-tax/state-taxes-on-capital-gains
-[2]: 
+[2]: https://en.wikipedia.org/wiki/State_income_tax#Rates_by_jurisdiction
