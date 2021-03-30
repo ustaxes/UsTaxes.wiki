@@ -31,10 +31,10 @@ We will assume the standard deduction for now, and prioritize features for peopl
 ### Credits
 
 * **Schedule EIC** is used to document a taxpayer's eligibility for the Earned Income Credit.
-   * In progress, see PR #181
+   * In progress, see [PR #181](https://github.com/ustaxes/UsTaxes/pull/181)
 
 * **Schedule 8812** is used to calculate the Child Tax Credit.
-   * In progress, see PR #191
+   * In progress, see [PR #191](https://github.com/ustaxes/UsTaxes/pull/191)
 
 * **Schedule R** is used to calculate the Credit for the Elderly or the Disabled.
 
