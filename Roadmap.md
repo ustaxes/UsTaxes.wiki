@@ -65,9 +65,13 @@ In 2014 there were two additions to Form 1040 due to the implementation of the A
 
 We should begin generating state returns. We will order them by perceived difficulty for now, as well as state population size. This will attempt to categorize them by complexity.
 
+
+
 | State | Abbr | Population | State Income Tax | Capital Gains Rates | Graduated Rates |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pennsylvania | PA  | 12,801,989 | TRUE | FALSE | FALSE |
+
+
 
 | Illinois | IL  | 12,671,821 | TRUE | FALSE | FALSE |
 | Ohio | OH  | 11,689,100 | TRUE | FALSE | FALSE |
