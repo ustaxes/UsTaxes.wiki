@@ -7,9 +7,7 @@ I'm going to begin drafting a progress roadmap on here, to enable us to begin to
 
 ### Prioritizing implementation of schedules, and tracking their progress
 
-The list of schedules and their descriptions are [lifted directly from wikipedia](https://en.wikipedia.org/wiki/IRS_tax_forms): 
-
-* We will assume the standard deduction for now, and prioritize features for people that take the standard deduction, which is x% of tax payers.
+We will assume the standard deduction for now, and prioritize features for people that take the standard deduction, which is x% of tax payers.
 
 * **Schedule B**: enumerates interest and/or dividend income, and is required if either interest or dividends received during the tax year exceed $1,500 from all sources or if the filer had certain foreign accounts.
 
@@ -64,4 +62,4 @@ In 2014 there were two additions to Form 1040 due to the implementation of the A
 
 * **Schedule 6** allows the taxpayer to appoint a third party to discuss the return with the IRS.
 
-
+**Note**: The list of schedules and their descriptions are [lifted directly from wikipedia](https://en.wikipedia.org/wiki/IRS_tax_forms).
