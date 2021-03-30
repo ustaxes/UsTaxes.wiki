@@ -1,13 +1,10 @@
-Welcome to the UsTaxes wiki!
-===
+# Roadmap
 
-I'm going to begin drafting a progress roadmap on here, to enable us to begin to prioritize and document our progress.
-
-## Roadmap
-
-### Prioritizing implementation of schedules, and tracking their progress
+## Prioritizing implementation of schedules, and tracking their progress
 
 We will assume the standard deduction for now, and prioritize features for people that take the standard deduction, which is x% of tax payers.
+
+### Standard deduction items
 
 * **Schedule B**: enumerates interest and/or dividend income, and is required if either interest or dividends received during the tax year exceed $1,500 from all sources or if the filer had certain foreign accounts.
 
@@ -31,7 +28,7 @@ We will assume the standard deduction for now, and prioritize features for peopl
 
 * **Schedule 5** is used to add up tax payments, such as estimated tax payments or any payments made when an extension of time is filed.
 
-#### Credits
+### Credits
 
 * **Schedule EIC** is used to document a taxpayer's eligibility for the Earned Income Credit.
    * In progress, see PR #181
@@ -43,11 +40,11 @@ We will assume the standard deduction for now, and prioritize features for peopl
 
 * **Schedule 3** is used to claim nonrefundable tax credits.
 
-#### Itemizing
+### Itemizing
 
 * **Schedule A**: itemizes allowable deductions against income; instead of filling out Schedule A, taxpayers may choose to take a standard deduction of between $12,000 and $24,000 (for tax year 2018), depending on age, filing status, and whether the taxpayer and/or spouse is blind.
 
-#### Specialty things
+### Specialty things
 These should be delayed without a compelling reason to priortize them, such as a convincing percentage of unsupported taxpayers.
 
 * **Schedule F** is used to report income and expenses related to farming.
@@ -58,7 +55,7 @@ These should be delayed without a compelling reason to priortize them, such as a
 
 In 2014 there were two additions to Form 1040 due to the implementation of the Affordable Care Act – the premium tax credit and the individual mandate.[6]
 
-#### Miscellaneous
+### Miscellaneous
 
 * **Schedule 6** allows the taxpayer to appoint a third party to discuss the return with the IRS.
 
