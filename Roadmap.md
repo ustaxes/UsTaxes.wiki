@@ -65,64 +65,65 @@ In 2014 there were two additions to Form 1040 due to the implementation of the A
 
 We should begin generating state returns. We will order them by perceived difficulty for now, as well as state population size. This will attempt to categorize them by complexity.
 
-|State|Abbr|Population|Has State Income Tax|Has Special Capital Gains Rates [1] |Has Graduated Rates [2]
-|-----|----|----|-----| ----| ----| ----|
-|Pennsylvania|PA |12,801,989|TRUE|FALSE|FALSE|
-|Illinois|IL |12,671,821|TRUE|FALSE|FALSE|
-|Ohio|OH |11,689,100|TRUE|FALSE|FALSE|
-|North Carolina|NC |10,488,084|TRUE|FALSE|FALSE|
-|Michigan|MI |9,986,857|TRUE|FALSE|FALSE|
-|Massachusetts|MA |6,892,503|TRUE|FALSE|FALSE|
-|Colorado|CO |5,758,736|TRUE|FALSE|FALSE|
-|Kentucky|KY |4,467,673|TRUE|FALSE|FALSE|
-|Utah|UT |3,205,958|TRUE|FALSE|FALSE|
-|New Hampshire|NH |1,359,711|TRUE|FALSE|FALSE|
-|California|CA |39,512,223|TRUE|FALSE|TRUE|
-|New York|NY |19,453,561|TRUE|FALSE|TRUE|
-|Georgia|GA |10,617,423|TRUE|FALSE|TRUE|
-|New Jersey|NJ |8,882,190|TRUE|FALSE|TRUE|
-|Virginia|VA |8,535,519|TRUE|FALSE|TRUE|
-|Indiana|IN |6,732,219|TRUE|FALSE|TRUE|
-|Missouri|MO |6,137,428|TRUE|FALSE|TRUE|
-|Maryland|MD |6,045,680|TRUE|FALSE|TRUE|
-|Minnesota|MN |5,639,632|TRUE|FALSE|TRUE|
-|Alabama|AL |4,903,185|TRUE|FALSE|TRUE|
-|Louisiana|LA |4,648,794|TRUE|FALSE|TRUE|
-|Oregon|OR |4,217,737|TRUE|FALSE|TRUE|
-|Oklahoma|OK |3,956,971|TRUE|FALSE|TRUE|
-|Connecticut|CT |3,565,278|TRUE|FALSE|TRUE|
-|Puerto Rico|PR |3,193,694|TRUE|FALSE|TRUE|
-|Iowa|IA |3,155,070|TRUE|FALSE|TRUE|
-|Mississippi|MS |2,976,149|TRUE|FALSE|TRUE|
-|Kansas|KS |2,913,314|TRUE|FALSE|TRUE|
-|Nebraska|NE |1,934,408|TRUE|FALSE|TRUE|
-|WestVirginia|WV |1,792,147|TRUE|FALSE|TRUE|
-|Idaho|ID |1,787,065|TRUE|FALSE|TRUE|
-|Maine|ME |1,344,212|TRUE|FALSE|TRUE|
-|Rhode Island|RI |1,059,361|TRUE|FALSE|TRUE|
-|Delaware|DE |973,764|TRUE|FALSE|TRUE|
-|District of Columbia|DC |705,749|TRUE|FALSE|TRUE|
-|Guam|GU |161,700|TRUE|FALSE|TRUE|
-|U.S.Virgin Islands|VI |103,700|TRUE|FALSE|TRUE|
-|American Samoa|AS |57,400|TRUE|FALSE|TRUE|
-|Northern Mariana Islands|MP |52,300|TRUE|FALSE|TRUE|
-|Arizona|AZ |7,278,717|TRUE|TRUE|TRUE|
-|Wisconsin|WI |5,822,434|TRUE|TRUE|TRUE|
-|South Carolina|SC |5,148,714|TRUE|TRUE|TRUE|
-|Arkansas|AR |3,017,804|TRUE|TRUE|TRUE|
-|New Mexico|NM |2,096,829|TRUE|TRUE|TRUE|
-|Hawaii|HI |1,415,872|TRUE|TRUE|TRUE|
-|Montana|MT |1,068,778|TRUE|TRUE|TRUE|
-|North Dakota|ND |762,062|TRUE|TRUE|TRUE|
-|Vermont|VT |623,989|TRUE|TRUE|TRUE|
-|Texas|TX |28,995,881|FALSE|FALSE|FALSE|
-|Florida|FL |21,477,737|FALSE|FALSE|FALSE|
-|Washington|WA |7,614,893|FALSE|FALSE|FALSE|
-|Tennessee|TN |6,829,174|FALSE|FALSE|FALSE|
-|Nevada|NV |3,080,156|FALSE|FALSE|FALSE|
-|South Dakota|SD |884,659|FALSE|FALSE|FALSE|
-|Alaska|AK |731,545|FALSE|FALSE|FALSE|
-|Wyoming|WY |578,759|FALSE|FALSE|FALSE|
+
+| State | Abbr | Population | State Income Tax | Special Capital Gains Rates | Graduated Rates 
+| ----- |---- |---- |----- | ---- | ---- | ---- |
+| Pennsylvania | PA  | 12 , 801 , 989 | TRUE | FALSE | FALSE |
+| Illinois | IL  | 12 , 671 , 821 | TRUE | FALSE | FALSE |
+| Ohio | OH  | 11 , 689 , 100 | TRUE | FALSE | FALSE |
+| North   Carolina | NC  | 10 , 488 , 084 | TRUE | FALSE | FALSE |
+| Michigan | MI  | 9 , 986 , 857 | TRUE | FALSE | FALSE |
+| Massachusetts | MA  | 6 , 892 , 503 | TRUE | FALSE | FALSE |
+| Colorado | CO  | 5 , 758 , 736 | TRUE | FALSE | FALSE |
+| Kentucky | KY  | 4 , 467 , 673 | TRUE | FALSE | FALSE |
+| Utah | UT  | 3 , 205 , 958 | TRUE | FALSE | FALSE |
+| New   Hampshire | NH  | 1 , 359 , 711 | TRUE | FALSE | FALSE |
+| California | CA  | 39 , 512 , 223 | TRUE | FALSE | TRUE |
+| New   York | NY  | 19 , 453 , 561 | TRUE | FALSE | TRUE |
+| Georgia | GA  | 10 , 617 , 423 | TRUE | FALSE | TRUE |
+| New   Jersey | NJ  | 8 , 882 , 190 | TRUE | FALSE | TRUE |
+| Virginia | VA  | 8 , 535 , 519 | TRUE | FALSE | TRUE |
+| Indiana | IN  | 6 , 732 , 219 | TRUE | FALSE | TRUE |
+| Missouri | MO  | 6 , 137 , 428 | TRUE | FALSE | TRUE |
+| Maryland | MD  | 6 , 045 , 680 | TRUE | FALSE | TRUE |
+| Minnesota | MN  | 5 , 639 , 632 | TRUE | FALSE | TRUE |
+| Alabama | AL  | 4 , 903 , 185 | TRUE | FALSE | TRUE |
+| Louisiana | LA  | 4 , 648 , 794 | TRUE | FALSE | TRUE |
+| Oregon | OR  | 4 , 217 , 737 | TRUE | FALSE | TRUE |
+| Oklahoma | OK  | 3 , 956 , 971 | TRUE | FALSE | TRUE |
+| Connecticut | CT  | 3 , 565 , 278 | TRUE | FALSE | TRUE |
+| Puerto   Rico | PR  | 3 , 193 , 694 | TRUE | FALSE | TRUE |
+| Iowa | IA  | 3 , 155 , 070 | TRUE | FALSE | TRUE |
+| Mississippi | MS  | 2 , 976 , 149 | TRUE | FALSE | TRUE |
+| Kansas | KS  | 2 , 913 , 314 | TRUE | FALSE | TRUE |
+| Nebraska | NE  | 1 , 934 , 408 | TRUE | FALSE | TRUE |
+| WestVirginia | WV  | 1 , 792 , 147 | TRUE | FALSE | TRUE |
+| Idaho | ID  | 1 , 787 , 065 | TRUE | FALSE | TRUE |
+| Maine | ME  | 1 , 344 , 212 | TRUE | FALSE | TRUE |
+| Rhode   Island | RI  | 1 , 059 , 361 | TRUE | FALSE | TRUE |
+| Delaware | DE  | 973 , 764 | TRUE | FALSE | TRUE |
+| District   of   Columbia | DC  | 705 , 749 | TRUE | FALSE | TRUE |
+| Guam | GU  | 161 , 700 | TRUE | FALSE | TRUE |
+| U . S . Virgin   Islands | VI  | 103 , 700 | TRUE | FALSE | TRUE |
+| American   Samoa | AS  | 57 , 400 | TRUE | FALSE | TRUE |
+| Northern   Mariana   Islands | MP  | 52 , 300 | TRUE | FALSE | TRUE |
+| Arizona | AZ  | 7 , 278 , 717 | TRUE | TRUE | TRUE |
+| Wisconsin | WI  | 5 , 822 , 434 | TRUE | TRUE | TRUE |
+| South   Carolina | SC  | 5 , 148 , 714 | TRUE | TRUE | TRUE |
+| Arkansas | AR  | 3 , 017 , 804 | TRUE | TRUE | TRUE |
+| New   Mexico | NM  | 2 , 096 , 829 | TRUE | TRUE | TRUE |
+| Hawaii | HI  | 1 , 415 , 872 | TRUE | TRUE | TRUE |
+| Montana | MT  | 1 , 068 , 778 | TRUE | TRUE | TRUE |
+| North   Dakota | ND  | 762 , 062 | TRUE | TRUE | TRUE |
+| Vermont | VT  | 623 , 989 | TRUE | TRUE | TRUE |
+| Texas | TX  | 28 , 995 , 881 | FALSE | FALSE | FALSE |
+| Florida | FL  | 21 , 477 , 737 | FALSE | FALSE | FALSE |
+| Washington | WA  | 7 , 614 , 893 | FALSE | FALSE | FALSE |
+| Tennessee | TN  | 6 , 829 , 174 | FALSE | FALSE | FALSE |
+| Nevada | NV  | 3 , 080 , 156 | FALSE | FALSE | FALSE |
+| South   Dakota | SD  | 884 , 659 | FALSE | FALSE | FALSE |
+| Alaska | AK  | 731 , 545 | FALSE | FALSE | FALSE |
+| Wyoming | WY  | 578 , 759 | FALSE | FALSE | FALSE |
 
 
 References:
