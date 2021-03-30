@@ -1,4 +1,4 @@
-# Roadmap
+# Federal 1040 Roadmap
 
 ## Prioritizing implementation of schedules, and tracking their progress
 
@@ -60,3 +60,8 @@ In 2014 there were two additions to Form 1040 due to the implementation of the A
 * **Schedule 6** allows the taxpayer to appoint a third party to discuss the return with the IRS.
 
 **Note**: The list of schedules and their descriptions are [lifted directly from wikipedia](https://en.wikipedia.org/wiki/IRS_tax_forms).
+
+# States roadmap
+
+We should begin generating state returns. We will order them by perceived difficulty for now, as well as state population size. This will attempt to categorize them by complexity.
+
