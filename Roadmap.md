@@ -44,6 +44,16 @@ We will assume the standard deduction for now, and prioritize features for peopl
 
 * **Schedule A**: itemizes allowable deductions against income; instead of filling out Schedule A, taxpayers may choose to take a standard deduction of between $12,000 and $24,000 (for tax year 2018), depending on age, filing status, and whether the taxpayer and/or spouse is blind.
 
+### Additional forms
+* **Form 2555**: Foreign Earned Income, is filed by taxpayers who have earned income from sources outside the United States exempt from U.S. income tax. U.S. citizens or resident aliens are taxed on their worldwide income. For those who qualify, however, Form 2555 can be used to exclude foreign earned income. Also, it can be used to claim a housing exclusion or deduction. A filer cannot exclude or deduct more than their foreign earned income for the tax 
+* **Form 4868**: Application for Automatic Extension of Time To File U.S. Individual Income Tax Return, is used to request an extension of time to file a federal income tax return for an individual (there is no extension to pay the tax).
+* **Form 8812**: The Additional child tax credit is a refundable tax credit.
+* **Form 8822**: Change of Address, is used to report a change of address to the Internal Revenue Service.
+* **Form 8850**: Pre-Screening Notice and Certification Request for the Work Opportunity Credit, is used in implementation of the federal government's Work Opportunity Tax Credit program.
+* **Form 8889**: Health Savings Accounts (HSAs), is used by Health Savings Account HSA holders. HSA administrators are required to send HSA account holders and file forms 1099SA and 5498SA with the IRS each year.
+* **Form 8917**: Tuition and fees deduction.[57]
+* **Form 8962**: The Premium tax credit is a refundable tax credit is used in conduction with healthcare subsidies offered for individuals and families participating in a healthcare exchange. Health exchanges send participants a form 1095-A each year.
+
 ### Specialty things
 These should be delayed without a compelling reason to priortize them, such as a convincing percentage of unsupported taxpayers.
 
