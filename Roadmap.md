@@ -51,11 +51,11 @@ We will assume the standard deduction for now, and prioritize features for peopl
 * **Form 8822**: Change of Address, is used to report a change of address to the Internal Revenue Service.
 * **Form 8850**: Pre-Screening Notice and Certification Request for the Work Opportunity Credit, is used in implementation of the federal government's Work Opportunity Tax Credit program.
 * **Form 8889**: Health Savings Accounts (HSAs), is used by Health Savings Account HSA holders. HSA administrators are required to send HSA account holders and file forms 1099SA and 5498SA with the IRS each year.
-* **Form 8917**: Tuition and fees deduction.[57]
+* **Form 8917**: Tuition and fees deduction.
 * **Form 8962**: The Premium tax credit is a refundable tax credit is used in conduction with healthcare subsidies offered for individuals and families participating in a healthcare exchange. Health exchanges send participants a form 1095-A each year.
 
 ### Specialty things
-These should be delayed without a compelling reason to priortize them, such as a convincing percentage of unsupported taxpayers.
+These should be delayed without a compelling reason to prioritize them, such as a convincing percentage of unsupported taxpayers.
 
 * **Schedule F** is used to report income and expenses related to farming.
 
